@@ -20,6 +20,6 @@ Some parts can be fitted to more than one laptop, so they have repositories of t
 
 > [!TIP]
 > If you own a Dell laptop and would love to contribute, feel free to contact me by
-> opening a discussion thread under any repository!
+> [opening a discussion](https://github.com/linux-dell/.github/discussions)!
 
 > Not affiliated with or endorsed by Dell.
