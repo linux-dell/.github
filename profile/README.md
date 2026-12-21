@@ -11,6 +11,7 @@ each fix. Each laptop has its own repository.
 |---|---|---|
 | [Dell Pro Max 16 Premium](https://github.com/linux-dell/ma16250) | MA16250 | Device owned |
 | [Dell Pro Max 18 Plus](https://github.com/linux-dell/mb18250) | MB18250 | Device owned |
+| [Alienware 18 Area-51](https://github.com/linux-dell/aa18250) | AA18250 | Device owned |
 
 Some parts can be fitted to more than one laptop, so they have repositories of their own.
 
