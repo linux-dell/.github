@@ -1,7 +1,7 @@
 ## Unofficial Linux Fixes for Dell Laptops
 
 > [!NOTE]
-> Everything here is tested on Fedora. Other distributions are supported on a best-effort
+> Everything here is tested on **Fedora**. Other distributions are supported on a best-effort
 > basis.
 
 Notes from running Linux on Dell laptops: what works, what needed fixing, and how to undo
@@ -18,4 +18,8 @@ Some parts can be fitted to more than one laptop, so they have repositories of t
 |---|---|---|---|
 | [Dell DW5934e](https://github.com/linux-dell/wwan-dw5934e) | 5G modem (WWAN) | Device owned | Foxconn, Snapdragon X72, `105b:e11d`, Dell Pro Max 18 Plus |
 
-Not affiliated with or endorsed by Dell.
+> [!TIP]
+> If you own a Dell laptop and would love to contribute, feel free to contact me by
+> opening a discussion thread under any repository!
+
+> Not affiliated with or endorsed by Dell.
