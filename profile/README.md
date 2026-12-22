@@ -19,6 +19,12 @@ Some parts can be fitted to more than one laptop, so they have repositories of t
 |---|---|---|---|
 | [Dell DW5934e](https://github.com/linux-dell/wwan-dw5934e) | 5G modem (WWAN) | Device owned | Foxconn, Snapdragon X72, `105b:e11d`, Dell Pro Max 18 Plus |
 
+Many settings in the BIOS setup are the same across Dell laptops, so they are collected in one place.
+
+| Guide | Covers | Tags |
+|---|---|---|
+| [Firmware setup](https://github.com/linux-dell/firmware-setup) | BIOS setup settings that matter for Linux | Storage mode, SATA/NVMe Operation, RAID On, AHCI/NVMe, Intel RST, VMD |
+
 > [!TIP]
 > If you own a Dell laptop and would love to contribute, feel free to contact me by
 > [opening a discussion](https://github.com/linux-dell/.github/discussions)!
