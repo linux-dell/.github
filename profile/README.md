@@ -9,7 +9,7 @@ each fix. Each laptop has its own repository.
 
 | Laptop | Model | Status | Dell OEM Support | Ubuntu Certified | RHEL Certified |
 |---|---|---|---|---|---|
-| [Dell Pro Max 16 Premium](https://github.com/linux-dell/ma16250) | MA16250 | Device owned | [Yes](https://www.dell.com/support/product-details/en-au/product/dell-pro-max-ma16250-laptop/drivers) | [Yes](https://ubuntu.com/certified/202504-36597) | [Yes](https://catalog.redhat.com/hardware/system/detail/283917) |
+| [Dell Pro Max 16 Premium](https://github.com/linux-dell/ma16250) | MA16250 | Device owned | [Yes](https://www.dell.com/support/product-details/en-au/product/dell-pro-max-ma16250-laptop/drivers) | [Yes](https://ubuntu.com/certified/platforms/15225) | [Yes](https://catalog.redhat.com/hardware/system/detail/283917) |
 | [Dell Pro Max 18 Plus](https://github.com/linux-dell/mb18250) | MB18250 | Device owned | [Yes](https://www.dell.com/support/product-details/en-au/product/dell-pro-max-mb18250-laptop/drivers) | [Yes](https://ubuntu.com/certified/platforms/15339) | [Yes](https://catalog.redhat.com/hardware/system/detail/284327) |
 | [Alienware 18 Area-51](https://github.com/linux-dell/aa18250) | AA18250 | Device owned | No | No | No |
 
