@@ -19,7 +19,7 @@ each fix. Each laptop has its own repository.
 | Guide | Type | Covers | Tags |
 |---|---|---|---|
 | [Dell DW5934e](https://github.com/linux-dell/wwan-dw5934e) | WWAN Modem (5G) | Steps and scripts to work on Linux | Foxconn, Snapdragon X72, `105b:e11d`, Dell Pro Max 18 Plus |
-| [Firmware setup](https://github.com/linux-dell/firmware-setup) | UEFI Firmware (BIOS) | Settings that matter for Linux | Storage mode, SATA/NVMe Operation, RAID On, AHCI/NVMe, Intel RST, VMD |
+| [Firmware setup](https://github.com/linux-dell/firmware-setup) | UEFI Firmware (BIOS) | Settings that matter for Linux | Storage mode, SATA/NVMe Operation, RAID On, AHCI/NVMe, Intel RST, VMD, Admin password, Battery charging mode |
 | [Intel NPU 3720](https://github.com/linux-dell/npu-intel-3720) | NPU | Setting up and test results for Intel AI Boost of Core Ultra 200H and 200HX | Arrow Lake, `8086:7d1d`, `8086:ad1d`, OpenVINO, NPU compiler, Dell Pro Max 16 Premium, Dell Pro Max 18 Plus, Alienware 18 Area-51 |
 
 > [!TIP]
