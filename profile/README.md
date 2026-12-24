@@ -14,17 +14,13 @@ each fix. Each laptop has its own repository.
 | [Alienware 18 Area-51](https://github.com/linux-dell/aa18250) | AA18250 | Device owned | No | No | No |
 | [Dell Inspiron 15 3525 / Vostro 3525](https://github.com/linux-dell/3525) | 3525 | Device owned | [Yes](https://www.dell.com/support/product-details/en-au/product/inspiron-15-3525-laptop/drivers) | Yes ([Inspiron](https://ubuntu.com/certified/platforms/12690), [Vostro](https://ubuntu.com/certified/platforms/12685), [Vostro](https://ubuntu.com/certified/platforms/12688)) | No |
 
-Some parts can be fitted to more than one laptop, so they have repositories of their own.
+### Common guides
 
-| Device | Type | Status | Tags |
+| Guide | Type | Covers | Tags |
 |---|---|---|---|
-| [Dell DW5934e](https://github.com/linux-dell/wwan-dw5934e) | 5G modem (WWAN) | Device owned | Foxconn, Snapdragon X72, `105b:e11d`, Dell Pro Max 18 Plus |
-
-Many settings in the BIOS setup are the same across Dell laptops, so they are collected in one place.
-
-| Guide | Covers | Tags |
-|---|---|---|
-| [Firmware setup](https://github.com/linux-dell/firmware-setup) | BIOS setup settings that matter for Linux | Storage mode, SATA/NVMe Operation, RAID On, AHCI/NVMe, Intel RST, VMD |
+| [Dell DW5934e](https://github.com/linux-dell/wwan-dw5934e) | WWAN Modem (5G) | Steps and scripts to work on Linux | Foxconn, Snapdragon X72, `105b:e11d`, Dell Pro Max 18 Plus |
+| [Firmware setup](https://github.com/linux-dell/firmware-setup) | UEFI Firmware (BIOS) | Settings that matter for Linux | Storage mode, SATA/NVMe Operation, RAID On, AHCI/NVMe, Intel RST, VMD |
+| [Intel NPU 3720](https://github.com/linux-dell/npu-intel-3720) | NPU | Setting up and test results for Intel AI Boost of Core Ultra 200H and 200HX | Arrow Lake, `8086:7d1d`, `8086:ad1d`, OpenVINO, NPU compiler, Dell Pro Max 16 Premium, Dell Pro Max 18 Plus, Alienware 18 Area-51 |
 
 > [!TIP]
 > If you own a Dell laptop and would love to contribute, feel free to contact me by
